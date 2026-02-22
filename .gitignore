@@ -1,6 +1,11 @@
-bin/
-obj/
-publish/
-appsettings.json
-*.db
+# Игнорируем результаты сборки во всех подпапках
+**/bin/
+**/obj/
+**/publish/
+
+# Игнорируем конфиг с паролем (именно в папке проекта)
+WebApp/appsettings.json
+
+# Игнорируем системный мусор
 .DS_Store
+*.user
